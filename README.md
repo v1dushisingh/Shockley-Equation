@@ -20,7 +20,7 @@ The script saves three figures in the repository folder.
 ## Outputs
 
 | File | Description |
-|--------|------|-------------|
+|------|-------------|
 `second.png` | I_D vs V_D for n = 1.0, 1.5, 2.0 (linear scale) |
 `third.png` | Same data with log-scale y-axis |
 `fourth.png` | Small-signal conductance g_d = dI_D/dV_D (log y-axis) |
