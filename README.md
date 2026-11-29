@@ -19,7 +19,7 @@ The script saves three figures in the repository folder.
 
 ## Outputs
 
-| Figure | File | Description |
+| File | Description |
 |--------|------|-------------|
 `second.png` | I_D vs V_D for n = 1.0, 1.5, 2.0 (linear scale) |
 `third.png` | Same data with log-scale y-axis |
